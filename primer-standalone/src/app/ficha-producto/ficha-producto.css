@@ -1,0 +1,15 @@
+.agotado {
+  border: 1px solid;
+  border-radius: 30px;
+  border-color: rgb(178, 82, 82);
+  padding: 8px 12px;
+  width: fit-content;
+}
+
+div {
+  border: 1px solid;
+  border-radius: 30px;
+  border-color: rgb(100, 224, 156);
+  padding: 8px 12px;
+  width: fit-content;
+}

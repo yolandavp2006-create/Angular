@@ -1,0 +1,13 @@
+<app-tarjeta-estado />
+
+<p appResaltado>Párrafo sin valor</p>
+<p appResaltado="lightblue">Párrafo con valor</p>
+<p [appResaltado]="color">Párrafo con property binding</p>
+
+<button appContadorClics>Click!</button>
+
+<p>{{ minutos | tiempoDesde }}</p>
+
+<app-estrella-valoracion [puntuacion]="3" [nombreProducto]="'Camiseta'" />
+<app-estrella-valoracion [puntuacion]="1" [nombreProducto]="'Pantalón'" />
+<app-estrella-valoracion [puntuacion]="5" [nombreProducto]="'Sudadera'" />

@@ -1,0 +1,9 @@
+<h3>{{ nombreProducto }}</h3>
+
+@for (estrella of [1, 2, 3, 4, 5]; track $index) {
+  @if ($index + 1 <= puntuacion) {
+    ⭐
+  } @else {
+    ☆
+  }
+}

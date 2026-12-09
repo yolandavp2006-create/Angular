@@ -1,0 +1,17 @@
+<input #nombreInput type="text" placeholder="Nombre del producto..." />
+<input #cantidadInput type="number" />
+<button
+  (click)="addArt(nombreInput.value, +cantidadInput.value)"
+  [disabled]="artEjemplo.length >= 5"
+>
+  Añadir
+</button>
+
+<ul>
+  @for (articulo of artEjemplo; track $index) {
+    <li>{{ articulo.nombre }} ×{{ articulo.cantidad }}</li>
+  } @empty {
+    <li>La lista está vacía.</li>
+  }
+</ul>
+<button (click)="artEjemplo = []">Vaciar</button>

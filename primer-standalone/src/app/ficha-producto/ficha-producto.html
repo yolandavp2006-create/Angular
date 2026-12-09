@@ -1,0 +1,6 @@
+<div [class.agotado]="!disponible">
+  <img [src]="imagenUrl" [alt]="nombre" width="500" height="500" />
+  <h3>{{ nombre }}</h3>
+  <p>{{ precio }} $</p>
+  <button [disabled]="!disponible">Añadir al carrito</button>
+</div>

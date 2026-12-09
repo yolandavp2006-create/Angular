@@ -1,0 +1,6 @@
+<h4>Carrito: {{ carrito.length }} productos</h4>
+@for (producto of carrito; track $index) {
+  <p>{{ producto }}</p>
+}
+
+<app-catalogo [productos]="productos" (anadido)="anadirCarrito($event)" />
